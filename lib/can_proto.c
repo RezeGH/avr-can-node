@@ -28,7 +28,7 @@ bool can_encode_sensor(uint8_t node_id, const sensor_msg_t *msg, can_frame_t *fr
 bool can_decode_sensor(const can_frame_t *frame, uint8_t *node_id, sensor_msg_t *msg)
 {
     if (frame == NULL || msg == NULL || frame->dlc < 4u ||
-        frame->id < CAN_ID_SENSOR_BASE || frame->id > CAN_ID_SENSOR_BASE + 0xFFu) {
+        frame->id < CAN_ID_SENSOR_BASE || frame->id > CAN_ID_SENSOR_BASE + 0x7Fu) {
         return false;
     }
     uint16_t light = (uint16_t)(((uint16_t)frame->data[0] << 8) | frame->data[1]);

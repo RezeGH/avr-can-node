@@ -27,12 +27,12 @@ Flash: 4.7 KB of 32 KB · RAM: 377 B of 2 KB.
 
 | Frame | ID | DLC | Content |
 |-------|----|-----|---------|
-| Sensor | `0x120 + node id` | 4 | light ‰ (uint16, big-endian), sequence counter, status flags (bit0 ADC fault, bit1 CAN errors) |
+| Sensor | `0x120 + node id` (node id 0x00-0x7F) | 4 | light ‰ (uint16, big-endian), sequence counter, status flags (bit0 ADC fault, bit1 CAN errors) |
 | Command | `0x200` | 2 | target node (`0xFF` = all), command (`1` = identify: LED blinks for 3 s) |
 
 ## Wiring
 
-![Breadboard wiring: Arduino Uno, MCP2515 module, LDR and status LED](docs/wiring.png)
+![Breadboard wiring: Arduino Uno, MCP2515 module, LDR and status LED](docs/wiring.jpg)
 
 | MCP2515 module | Arduino Uno |
 |----------------|-------------|

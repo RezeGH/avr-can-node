@@ -85,6 +85,8 @@ static void test_sensor_frame_rejects(void)
     frame.id = 0x100;
     frame.data[0] = 0;
     CHECK(!can_decode_sensor(&frame, NULL, &msg));           /* not a sensor id */
+    frame.id = CAN_ID_COMMAND;
+    CHECK(!can_decode_sensor(&frame, NULL, &msg));           /* the command id is not a sensor id */
 }
 
 static void test_commands(void)
