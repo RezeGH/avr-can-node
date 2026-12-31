@@ -32,7 +32,7 @@ Flash: 4.7 KB of 32 KB · RAM: 377 B of 2 KB.
 
 ## Wiring
 
-![Breadboard wiring: Arduino Uno, MCP2515 module, LDR and status LED](docs/wiring.jpg)
+![Breadboard wiring: Arduino Uno, MCP2515 module, LDR and status LED](docs/wiring.png)
 
 | MCP2515 module | Arduino Uno |
 |----------------|-------------|
