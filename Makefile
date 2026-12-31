@@ -34,7 +34,7 @@ node.hex: node.elf
 	$(OBJCOPY) -O ihex -R .eeprom $< $@
 
 size: node.elf
-	$(SIZE) --mcu=$(MCU) -C $< || $(SIZE) $<
+	$(SIZE) --format=avr --mcu=$(MCU) $< || $(SIZE) $<
 
 flash: node.hex
 	avrdude -c arduino -p m328p -P $(PORT) -b 115200 -U flash:w:node.hex:i
